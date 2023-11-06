@@ -1,0 +1,182 @@
+{
+  "format": 1,
+  "restore": {
+    "E:\\Desarrollo\\Tech-Portfolio\\TechPortfolio_2016_2025\\FullStack_AI_2023_2025\\UserPortal_AngularDotNet_2024_Implementation\\backend\\UserPortal.Infrastructure\\UserPortal.Infrastructure.csproj": {}
+  },
+  "projects": {
+    "E:\\Desarrollo\\Tech-Portfolio\\TechPortfolio_2016_2025\\FullStack_AI_2023_2025\\UserPortal_AngularDotNet_2024_Implementation\\backend\\UserPortal.Core\\UserPortal.Core.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "E:\\Desarrollo\\Tech-Portfolio\\TechPortfolio_2016_2025\\FullStack_AI_2023_2025\\UserPortal_AngularDotNet_2024_Implementation\\backend\\UserPortal.Core\\UserPortal.Core.csproj",
+        "projectName": "UserPortal.Core",
+        "projectPath": "E:\\Desarrollo\\Tech-Portfolio\\TechPortfolio_2016_2025\\FullStack_AI_2023_2025\\UserPortal_AngularDotNet_2024_Implementation\\backend\\UserPortal.Core\\UserPortal.Core.csproj",
+        "packagesPath": "C:\\Users\\user\\.nuget\\packages\\",
+        "outputPath": "E:\\Desarrollo\\Tech-Portfolio\\TechPortfolio_2016_2025\\FullStack_AI_2023_2025\\UserPortal_AngularDotNet_2024_Implementation\\backend\\UserPortal.Core\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\user\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "System.ComponentModel.Annotations": {
+              "target": "Package",
+              "version": "[5.0.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.304/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "E:\\Desarrollo\\Tech-Portfolio\\TechPortfolio_2016_2025\\FullStack_AI_2023_2025\\UserPortal_AngularDotNet_2024_Implementation\\backend\\UserPortal.Infrastructure\\UserPortal.Infrastructure.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "E:\\Desarrollo\\Tech-Portfolio\\TechPortfolio_2016_2025\\FullStack_AI_2023_2025\\UserPortal_AngularDotNet_2024_Implementation\\backend\\UserPortal.Infrastructure\\UserPortal.Infrastructure.csproj",
+        "projectName": "UserPortal.Infrastructure",
+        "projectPath": "E:\\Desarrollo\\Tech-Portfolio\\TechPortfolio_2016_2025\\FullStack_AI_2023_2025\\UserPortal_AngularDotNet_2024_Implementation\\backend\\UserPortal.Infrastructure\\UserPortal.Infrastructure.csproj",
+        "packagesPath": "C:\\Users\\user\\.nuget\\packages\\",
+        "outputPath": "E:\\Desarrollo\\Tech-Portfolio\\TechPortfolio_2016_2025\\FullStack_AI_2023_2025\\UserPortal_AngularDotNet_2024_Implementation\\backend\\UserPortal.Infrastructure\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\user\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "E:\\Desarrollo\\Tech-Portfolio\\TechPortfolio_2016_2025\\FullStack_AI_2023_2025\\UserPortal_AngularDotNet_2024_Implementation\\backend\\UserPortal.Core\\UserPortal.Core.csproj": {
+                "projectPath": "E:\\Desarrollo\\Tech-Portfolio\\TechPortfolio_2016_2025\\FullStack_AI_2023_2025\\UserPortal_AngularDotNet_2024_Implementation\\backend\\UserPortal.Core\\UserPortal.Core.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Azure.AI.OpenAI": {
+              "target": "Package",
+              "version": "[1.0.0-beta.12, )"
+            },
+            "Azure.Messaging.ServiceBus": {
+              "target": "Package",
+              "version": "[7.17.0, )"
+            },
+            "Azure.Storage.Blobs": {
+              "target": "Package",
+              "version": "[12.19.1, )"
+            },
+            "Microsoft.EntityFrameworkCore.SqlServer": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            },
+            "Microsoft.EntityFrameworkCore.Tools": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[8.0.0, )"
+            },
+            "Microsoft.Extensions.Configuration.Abstractions": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            },
+            "Microsoft.Extensions.Logging.Abstractions": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.304/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

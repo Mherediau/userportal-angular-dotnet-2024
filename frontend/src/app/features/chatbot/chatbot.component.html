@@ -1,0 +1,65 @@
+<div class="chatbot-container">
+  <mat-card class="chat-card">
+    <mat-card-header>
+      <mat-card-title>
+        <mat-icon>smart_toy</mat-icon>
+        AI Assistant
+      </mat-card-title>
+    </mat-card-header>
+
+    <mat-card-content>
+      <div class="messages-container">
+        @for (message of messages(); track message.timestamp) {
+          <div class="message" [class.user-message]="message.isUser" [class.bot-message]="!message.isUser">
+            <div class="message-content">
+              <div class="message-avatar">
+                <mat-icon>{{ message.isUser ? 'person' : 'smart_toy' }}</mat-icon>
+              </div>
+              <div class="message-bubble">
+                <p>{{ message.content }}</p>
+                <span class="message-time">{{ message.timestamp | date: 'shortTime' }}</span>
+              </div>
+            </div>
+          </div>
+        }
+
+        @if (isLoading()) {
+          <div class="message bot-message">
+            <div class="message-content">
+              <div class="message-avatar">
+                <mat-icon>smart_toy</mat-icon>
+              </div>
+              <div class="message-bubble">
+                <div class="typing-indicator">
+                  <span></span>
+                  <span></span>
+                  <span></span>
+                </div>
+              </div>
+            </div>
+          </div>
+        }
+      </div>
+
+      <div class="input-container">
+        <mat-form-field appearance="outline" class="message-input">
+          <mat-label>Type your message...</mat-label>
+          <input 
+            matInput 
+            [(ngModel)]="userInput"
+            (keypress)="handleKeyPress($event)"
+            [disabled]="isLoading()"
+            placeholder="Ask me anything about HR, IT support, or facilities">
+        </mat-form-field>
+        
+        <button 
+          mat-fab 
+          color="primary" 
+          (click)="sendMessage()"
+          [disabled]="!userInput.trim() || isLoading()">
+          <mat-icon>send</mat-icon>
+        </button>
+      </div>
+    </mat-card-content>
+  </mat-card>
+</div>

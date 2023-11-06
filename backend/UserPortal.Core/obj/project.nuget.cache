@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "UBnsD3rZcUw=",
+  "success": true,
+  "projectFilePath": "E:\\Desarrollo\\Tech-Portfolio\\TechPortfolio_2016_2025\\FullStack_AI_2023_2025\\UserPortal_AngularDotNet_2024_Implementation\\backend\\UserPortal.Core\\UserPortal.Core.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\user\\.nuget\\packages\\system.componentmodel.annotations\\5.0.0\\system.componentmodel.annotations.5.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}

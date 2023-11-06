@@ -1,0 +1,117 @@
+<div class="dashboard-container">
+  <h1>Welcome to Employee Portal</h1>
+
+  <!-- Statistics Cards -->
+  <div class="stats-grid">
+    <mat-card class="stat-card">
+      <mat-card-header>
+        <mat-icon class="stat-icon pending">pending_actions</mat-icon>
+      </mat-card-header>
+      <mat-card-content>
+        <h2>{{ stats().pendingLeaveRequests }}</h2>
+        <p>Pending Requests</p>
+      </mat-card-content>
+    </mat-card>
+
+    <mat-card class="stat-card">
+      <mat-card-header>
+        <mat-icon class="stat-icon upcoming">event</mat-icon>
+      </mat-card-header>
+      <mat-card-content>
+        <h2>{{ stats().upcomingLeaves }}</h2>
+        <p>Upcoming Leaves</p>
+      </mat-card-content>
+    </mat-card>
+
+    <mat-card class="stat-card">
+      <mat-card-header>
+        <mat-icon class="stat-icon notifications">notifications</mat-icon>
+      </mat-card-header>
+      <mat-card-content>
+        <h2>{{ stats().unreadNotifications }}</h2>
+        <p>Notifications</p>
+      </mat-card-content>
+    </mat-card>
+
+    <mat-card class="stat-card">
+      <mat-card-header>
+        <mat-icon class="stat-icon documents">description</mat-icon>
+      </mat-card-header>
+      <mat-card-content>
+        <h2>{{ stats().documentsToSign }}</h2>
+        <p>Documents to Sign</p>
+      </mat-card-content>
+    </mat-card>
+  </div>
+
+  <!-- Recent Leave Requests -->
+  <mat-card class="recent-leaves-card">
+    <mat-card-header>
+      <mat-card-title>Recent Leave Requests</mat-card-title>
+      <button mat-button color="primary" (click)="navigateToLeaveRequests()">
+        View All
+      </button>
+    </mat-card-header>
+
+    <mat-card-content>
+      @if (isLoading()) {
+        <p>Loading...</p>
+      } @else {
+        <table mat-table [dataSource]="recentLeaveRequests()" class="leave-table">
+          <ng-container matColumnDef="leaveType">
+            <th mat-header-cell *matHeaderCellDef>Type</th>
+            <td mat-cell *matCellDef="let element">{{ element.leaveType }}</td>
+          </ng-container>
+
+          <ng-container matColumnDef="startDate">
+            <th mat-header-cell *matHeaderCellDef>Start Date</th>
+            <td mat-cell *matCellDef="let element">{{ element.startDate | date: 'mediumDate' }}</td>
+          </ng-container>
+
+          <ng-container matColumnDef="endDate">
+            <th mat-header-cell *matHeaderCellDef>End Date</th>
+            <td mat-cell *matCellDef="let element">{{ element.endDate | date: 'mediumDate' }}</td>
+          </ng-container>
+
+          <ng-container matColumnDef="status">
+            <th mat-header-cell *matHeaderCellDef>Status</th>
+            <td mat-cell *matCellDef="let element">
+              <mat-chip [color]="getStatusColor(element.status)">
+                {{ element.status }}
+              </mat-chip>
+            </td>
+          </ng-container>
+
+          <tr mat-header-row *matHeaderRowDef="displayedColumns"></tr>
+          <tr mat-row *matRowDef="let row; columns: displayedColumns;"></tr>
+        </table>
+      }
+    </mat-card-content>
+  </mat-card>
+
+  <!-- Quick Actions -->
+  <div class="quick-actions">
+    <h2>Quick Actions</h2>
+    <div class="actions-grid">
+      <button mat-raised-button color="primary" (click)="navigateToLeaveRequests()">
+        <mat-icon>add</mat-icon>
+        Request Leave
+      </button>
+      
+      <button mat-raised-button color="accent" (click)="navigateToChatbot()">
+        <mat-icon>smart_toy</mat-icon>
+        Ask AI Assistant
+      </button>
+      
+      <button mat-raised-button>
+        <mat-icon>upload_file</mat-icon>
+        Upload Document
+      </button>
+      
+      <button mat-raised-button>
+        <mat-icon>receipt</mat-icon>
+        Submit Expense
+      </button>
+    </div>
+  </div>
+</div>
